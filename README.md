@@ -5,6 +5,8 @@
 <p align="center"><b>An AI career coach and job-application assistant that runs on your own computer.</b><br>
 It finds jobs that fit you, writes a truthful CV and cover letter for each one, fills in the application form in your own browser, and shows you what actually gets answers.</p>
 
+<p align="center">Built by <b>Thanos Paidoulias</b></p>
+
 <p align="center"><i>Work in progress. The source code is private while the tool is in development; this page describes what it does and how it is built.</i></p>
 
 ![The Jobs screen: found jobs with an overall score, interest and chances, and the selected job beside the list](docs/jobs-dark.png)
